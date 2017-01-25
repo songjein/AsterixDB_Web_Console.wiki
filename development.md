@@ -5,21 +5,19 @@ git config --global user.email '깃헙에 등록된 이메일'
 
 Commit 하실 때, 이름이 올라가요
 
-그 이후에 git clone 프로젝트 받으신 다음
-
-작업을 public 폴더 밑에 app에서 하시면 됩니다.
-
-튜토리얼에서 하신 것 처럼요
+그 이후에 git clone 프로젝트 받으신 다음 **npm install** 후
+## 작업은 public 폴더 밑에 app에서 하시면 됩니다.
+## 서버 실행은 **npm start**
 
 작업 끝나신 후엔
 
-**git status** 한번 쳐서 수정 사항 확인 후
+1. **git status** 한번 쳐서 수정 사항 확인 후
 
-**git add .** 명령으로 커밋을 하기 위한 준비를 하고
+2. **git add .** (.까지) 명령으로 커밋을 하기 위한 준비를 하고
 
-**git commit -m **진행한 작업 내용"** 으로 커밋을 하신 후
+3. **git commit -m **진행한 작업 내용"** 으로 커밋을 하신 후
 
-**git push origin master** 명령을 치신 후에, 깃헙 아이디, 비밀번호를 치시면 최종적으로 깃헙 저장소에 푸쉬가 됩니다
+4. **git push origin master** 명령을 치신 후에, 깃헙 아이디, 비밀번호를 치시면 최종적으로 깃헙 저장소에 푸쉬가 됩니다
 
 항상 작업 시작하시거나 푸쉬하기 전엔, **git pull origin master** 를 한번 쳐줘서 
 저장소로부터 최신 코드로 업데이트 하시고 나서 푸쉬하시면 될꺼같습니다
