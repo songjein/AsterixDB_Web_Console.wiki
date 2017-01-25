@@ -10,6 +10,7 @@ Commit 하실 때, 이름이 올라가요
 
 그 이후에 
 **git clone https://github.com/songjein/AsterixDB_Web_Console.git**
+
 받으신 다음 **npm install** 후
 ### 작업은 public 폴더 밑에 app에서 하시면 됩니다.
 ### 서버 실행은 **npm start**
