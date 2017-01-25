@@ -1,5 +1,6 @@
 일단 시스템에서
 **git config --global user.name '깃헙이름'**
+
 **git config --global user.email '깃헙에 등록된 이메일'**
 을 등록하셔야
 
