@@ -1,3 +1,4 @@
+#개발 방법
 일단 시스템에서
 
 **git config --global user.name '깃헙이름'**
