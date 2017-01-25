@@ -6,7 +6,7 @@
 **git config --global user.email '깃헙에 등록된 이메일'**
 을 등록하셔야
 
-Commit 하실 때, 이름이 올라가요
+Commit 하실 때, 이름이 올라갑니다
 
 그 이후에 
 **git clone https://github.com/songjein/AsterixDB_Web_Console.git**
