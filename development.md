@@ -22,7 +22,8 @@ Commit 하실 때, 이름이 올라가요
 2. **git add .** (.까지) 명령으로 커밋을 하기 위한 준비를 하고
 
 3. **git commit -m "진행한 작업 내용"** 으로 커밋을 하신 후 
-   (참조 : https://github.com/songjein/AsterixDB_Web_Console/commits/master)
+   
+(참조 : https://github.com/songjein/AsterixDB_Web_Console/commits/master)
 
 4. **git push origin master** 명령을 치신 후에, 깃헙 아이디, 비밀번호를 치시면 최종적으로 깃헙 저장소에 푸쉬가 됩니다
 
